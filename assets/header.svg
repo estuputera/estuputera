@@ -104,7 +104,7 @@
     <circle cx="62" cy="50" r="4.5" fill="#34D399" class="pulse" />
     <text x="76" y="54" class="badge-text">AVAILABLE FOR FREELANCE</text>
 
-    <text x="44" y="118" class="title">Estu Putera</text>
+    <text x="44" y="118" class="title"><tspan fill="#F8FAFC">Estu</tspan><tspan fill="#38BDF8">Builds</tspan></text>
     <text x="44" y="149" class="subtitle">AI-Assisted Full-Stack Builder · Student &amp; Freelancer</text>
     <text x="44" y="173" class="submuted">Laravel backend roots meets modern AI-accelerated product shipping.</text>
 
@@ -132,7 +132,7 @@
     <circle cx="542" cy="49" r="4.5" fill="#EF4444" fill-opacity="0.85" />
     <circle cx="558" cy="49" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
     <circle cx="574" cy="49" r="4.5" fill="#10B981" fill-opacity="0.85" />
-    <text x="655" y="53" class="meta">estuputera.ts</text>
+    <text x="655" y="53" class="meta">estubuilds.ts</text>
 
     <!-- Code Lines -->
     <text x="542" y="90" class="code">

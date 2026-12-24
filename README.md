@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Estu Putera — AI-Assisted Full-Stack Builder" width="100%" />
+  <img src="./assets/header.svg" alt="EstuBuilds — AI-Assisted Full-Stack Builder" width="100%" />
 
   <br /><br />
 
   <a href="https://github.com/estuputera">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=36&lines=AI-Assisted+Full-Stack+Builder+%E2%80%94+Idea+to+Product%2C+Fast;Strong+Laravel+Backend+Roots+%2B+Modern+TypeScript+Stack;University+Student+%7C+Freelance+Web%2C+Mobile+%26+Desktop+Dev" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=36&lines=EstuBuilds+%E2%80%94+AI-Assisted+Full-Stack+Builder;Strong+Laravel+Backend+Roots+%2B+Modern+TypeScript+Stack;University+Student+%7C+Freelance+Web%2C+Mobile+%26+Desktop+Dev" alt="Typing SVG" />
   </a>
 
   <p>
@@ -19,7 +19,7 @@
 
 ### About Me
 
-I'm **Estu Putera**, a university student and freelance **AI-assisted full-stack builder**. My engineering roots come from building solid backend systems with **Laravel, PHP, and MySQL** — and today I combine those fundamentals with **AI-accelerated ("vibe coding") workflows** and modern **Next.js, TypeScript, and Supabase** to take ideas from concept to real, working products fast.
+Welcome to **EstuBuilds** — my software engineering &amp; vibe-coding space. I'm a university student and freelance **AI-assisted full-stack builder**. My engineering roots come from building solid backend systems with **Laravel, PHP, and MySQL** — and today I combine those fundamentals with **AI-accelerated ("vibe coding") workflows** and modern **Next.js, TypeScript, and Supabase** to take ideas from concept to real, working products fast.
 
 <table>
   <tr>
@@ -84,7 +84,7 @@ I'm **Estu Putera**, a university student and freelance **AI-assisted full-stack
 ### GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=estuputera&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="Estu Putera GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=estuputera&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="EstuBuilds GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=estuputera&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=estuputera&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
@@ -98,7 +98,7 @@ I'm **Estu Putera**, a university student and freelance **AI-assisted full-stack
   <p>Need a fast MVP, web app, Laravel system, or cross-platform build? Let's talk.</p>
 
   <a href="https://github.com/estuputera">
-    <img src="https://img.shields.io/badge/GitHub-estuputera-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-EstuBuilds-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <!-- Uncomment and replace with your links anytime:
   <a href="mailto:your-email@example.com">
