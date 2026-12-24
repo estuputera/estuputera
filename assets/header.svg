@@ -105,7 +105,7 @@
     <text x="76" y="54" class="badge-text">AVAILABLE FOR FREELANCE</text>
 
     <text x="44" y="118" class="title"><tspan fill="#F8FAFC">Estu</tspan><tspan fill="#38BDF8">Builds</tspan></text>
-    <text x="44" y="149" class="subtitle">AI-Assisted Full-Stack Builder · Student &amp; Freelancer</text>
+    <text x="44" y="149" class="subtitle">AI-Assisted Full-Stack Builder · Freelance Developer</text>
     <text x="44" y="173" class="submuted">Laravel backend roots meets modern AI-accelerated product shipping.</text>
 
     <!-- Bottom Tech Pills -->
@@ -143,7 +143,7 @@
     </text>
     <text x="556" y="112" class="code">
       <tspan fill="#38BDF8">role</tspan><tspan fill="#64748B">: </tspan>
-      <tspan fill="#34D399">"Student &amp; Freelancer"</tspan><tspan fill="#64748B">,</tspan>
+      <tspan fill="#34D399">"Freelance Builder"</tspan><tspan fill="#64748B">,</tspan>
     </text>
     <text x="556" y="134" class="code">
       <tspan fill="#38BDF8">roots</tspan><tspan fill="#64748B">: [</tspan>

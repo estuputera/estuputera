@@ -4,13 +4,12 @@
   <br /><br />
 
   <a href="https://github.com/estuputera">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=36&lines=EstuBuilds+%E2%80%94+AI-Assisted+Full-Stack+Builder;Strong+Laravel+Backend+Roots+%2B+Modern+TypeScript+Stack;University+Student+%7C+Freelance+Web%2C+Mobile+%26+Desktop+Dev" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=36&lines=EstuBuilds+%E2%80%94+AI-Assisted+Full-Stack+Builder;Strong+Laravel+Backend+Roots+%2B+Modern+TypeScript+Stack;Freelance+Web%2C+Mobile+%26+Desktop+App+Builder" alt="Typing SVG" />
   </a>
 
   <p>
     <img src="https://img.shields.io/badge/Status-Open%20for%20Freelance-10B981?style=for-the-badge&labelColor=0F172A" alt="Open for Freelance" />
     <img src="https://img.shields.io/badge/Role-AI--Assisted%20Builder-818CF8?style=for-the-badge&labelColor=0F172A" alt="AI-Assisted Builder" />
-    <img src="https://img.shields.io/badge/University-Student-38BDF8?style=for-the-badge&labelColor=0F172A" alt="University Student" />
     <img src="https://komarev.com/ghpvc/?username=estuputera&label=Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
@@ -19,7 +18,7 @@
 
 ### About Me
 
-Welcome to **EstuBuilds** — my software engineering &amp; vibe-coding space. I'm a university student and freelance **AI-assisted full-stack builder**. My engineering roots come from building solid backend systems with **Laravel, PHP, and MySQL** — and today I combine those fundamentals with **AI-accelerated ("vibe coding") workflows** and modern **Next.js, TypeScript, and Supabase** to take ideas from concept to real, working products fast.
+Welcome to **EstuBuilds** — my software engineering &amp; vibe-coding space. I'm a freelance **AI-assisted full-stack builder**. My engineering roots come from building solid backend systems with **Laravel, PHP, and MySQL** — and today I combine those fundamentals with **AI-accelerated ("vibe coding") workflows** and modern **Next.js, TypeScript, and Supabase** to take ideas from concept to real, working products fast.
 
 <table>
   <tr>
