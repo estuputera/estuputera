@@ -44,6 +44,12 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       font-weight: 500;
       font-size: 16px;
+      fill: #CBD5E1;
+    }
+    .submuted {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 400;
+      font-size: 14.5px;
       fill: #94A3B8;
     }
     .badge-text {
@@ -53,6 +59,11 @@
       fill: #34D399;
       letter-spacing: 0.03em;
     }
+    .tag {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+    }
     .meta {
       font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
       font-size: 12px;
@@ -60,7 +71,7 @@
     }
     .code {
       font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-      font-size: 12.5px;
+      font-size: 12.2px;
     }
     .pulse {
       animation: pulseAnim 2.2s ease-in-out infinite;
@@ -89,68 +100,66 @@
     <rect x="0" y="0" width="900" height="2.5" fill="url(#accentLine)" />
 
     <!-- Left Column: Identity -->
-    <!-- Availability Pill -->
-    <rect x="44" y="38" width="206" height="28" rx="14" fill="#064E3B" fill-opacity="0.35" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
-    <circle cx="62" cy="52" r="4.5" fill="#34D399" class="pulse" />
-    <text x="76" y="56" class="badge-text">AVAILABLE FOR FREELANCE</text>
+    <rect x="44" y="36" width="206" height="28" rx="14" fill="#064E3B" fill-opacity="0.35" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="62" cy="50" r="4.5" fill="#34D399" class="pulse" />
+    <text x="76" y="54" class="badge-text">AVAILABLE FOR FREELANCE</text>
 
-    <!-- Main Name -->
-    <text x="44" y="122" class="title">Estu Putera</text>
+    <text x="44" y="118" class="title">Estu Putera</text>
+    <text x="44" y="149" class="subtitle">AI-Assisted Full-Stack Builder · Student &amp; Freelancer</text>
+    <text x="44" y="173" class="submuted">Laravel backend roots meets modern AI-accelerated product shipping.</text>
 
-    <!-- Role Subtitle -->
-    <text x="44" y="154" class="subtitle">University Student · Freelance Full-Stack Developer</text>
-    <text x="44" y="178" class="subtitle" fill="#64748B">Crafting fast Web, Mobile &amp; Desktop apps with TypeScript.</text>
+    <!-- Bottom Tech Pills -->
+    <rect x="44" y="202" width="78" height="26" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="83" y="219" text-anchor="middle" class="tag" fill="#FB7185">Laravel</text>
 
-    <!-- Bottom Tech Tags -->
-    <rect x="44" y="204" width="84" height="24" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
-    <text x="58" y="220" class="meta" fill="#38BDF8">Next.js</text>
+    <rect x="130" y="202" width="78" height="26" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="169" y="219" text-anchor="middle" class="tag" fill="#38BDF8">Next.js</text>
 
-    <rect x="136" y="204" width="104" height="24" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
-    <text x="150" y="220" class="meta" fill="#818CF8">TypeScript</text>
+    <rect x="216" y="202" width="98" height="26" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="265" y="219" text-anchor="middle" class="tag" fill="#818CF8">TypeScript</text>
 
-    <rect x="248" y="204" width="92" height="24" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
-    <text x="263" y="220" class="meta" fill="#34D399">Supabase</text>
+    <rect x="322" y="202" width="86" height="26" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="365" y="219" text-anchor="middle" class="tag" fill="#34D399">Supabase</text>
 
-    <rect x="348" y="204" width="96" height="24" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
-    <text x="360" y="220" class="meta" fill="#F472B6">Cross-Plat</text>
+    <rect x="416" y="202" width="88" height="26" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="460" y="219" text-anchor="middle" class="tag" fill="#FBBF24">AI-First</text>
 
     <!-- Right Column: Minimal Developer Terminal Card -->
-    <rect x="524" y="34" width="332" height="192" rx="12" fill="#0B1120" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
-    <!-- Terminal Header -->
+    <rect x="524" y="34" width="332" height="194" rx="12" fill="#0B1120" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
     <rect x="524" y="34" width="332" height="30" rx="12" fill="#111827" />
     <rect x="524" y="52" width="332" height="12" fill="#111827" />
     <line x1="524" y1="64" x2="856" y2="64" stroke="#1E293B" stroke-width="1" />
     <circle cx="542" cy="49" r="4.5" fill="#EF4444" fill-opacity="0.85" />
     <circle cx="558" cy="49" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
     <circle cx="574" cy="49" r="4.5" fill="#10B981" fill-opacity="0.85" />
-    <text x="655" y="53" class="meta" fill="#64748B">estuputera.ts</text>
+    <text x="655" y="53" class="meta">estuputera.ts</text>
 
     <!-- Code Lines -->
     <text x="542" y="90" class="code">
       <tspan fill="#C084FC">const</tspan>
-      <tspan fill="#E2E8F0"> dev </tspan>
+      <tspan fill="#E2E8F0"> builder </tspan>
       <tspan fill="#64748B">=</tspan>
       <tspan fill="#E2E8F0"> {</tspan>
     </text>
-    <text x="558" y="112" class="code">
+    <text x="556" y="112" class="code">
       <tspan fill="#38BDF8">role</tspan><tspan fill="#64748B">: </tspan>
       <tspan fill="#34D399">"Student &amp; Freelancer"</tspan><tspan fill="#64748B">,</tspan>
     </text>
-    <text x="558" y="134" class="code">
-      <tspan fill="#38BDF8">stack</tspan><tspan fill="#64748B">: [</tspan>
+    <text x="556" y="134" class="code">
+      <tspan fill="#38BDF8">roots</tspan><tspan fill="#64748B">: [</tspan>
+      <tspan fill="#FB7185">"Laravel"</tspan><tspan fill="#64748B">, </tspan>
+      <tspan fill="#FB7185">"PHP"</tspan><tspan fill="#64748B">, </tspan>
+      <tspan fill="#FB7185">"MySQL"</tspan><tspan fill="#64748B">],</tspan>
+    </text>
+    <text x="556" y="156" class="code">
+      <tspan fill="#38BDF8">now</tspan><tspan fill="#64748B">: [</tspan>
       <tspan fill="#FBBF24">"Next.js"</tspan><tspan fill="#64748B">, </tspan>
       <tspan fill="#FBBF24">"TS"</tspan><tspan fill="#64748B">, </tspan>
       <tspan fill="#FBBF24">"Supabase"</tspan><tspan fill="#64748B">],</tspan>
     </text>
-    <text x="558" y="156" class="code">
-      <tspan fill="#38BDF8">targets</tspan><tspan fill="#64748B">: [</tspan>
-      <tspan fill="#FBBF24">"Web"</tspan><tspan fill="#64748B">, </tspan>
-      <tspan fill="#FBBF24">"Android"</tspan><tspan fill="#64748B">, </tspan>
-      <tspan fill="#FBBF24">"Desktop"</tspan><tspan fill="#64748B">],</tspan>
-    </text>
-    <text x="558" y="178" class="code">
-      <tspan fill="#38BDF8">building</tspan><tspan fill="#64748B">: </tspan>
-      <tspan fill="#34D399">"RutinFlow"</tspan><tspan fill="#64748B">,</tspan>
+    <text x="556" y="178" class="code">
+      <tspan fill="#38BDF8">flow</tspan><tspan fill="#64748B">: </tspan>
+      <tspan fill="#34D399">"AI-Assisted · Idea-&gt;Ship"</tspan><tspan fill="#64748B">,</tspan>
     </text>
     <text x="542" y="200" class="code">
       <tspan fill="#E2E8F0">}</tspan><tspan fill="#64748B">;</tspan>

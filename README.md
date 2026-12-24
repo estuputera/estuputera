@@ -1,15 +1,16 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Estu Putera — University Student & Freelance Full-Stack Developer" width="100%" />
+  <img src="./assets/header.svg" alt="Estu Putera — AI-Assisted Full-Stack Builder" width="100%" />
 
   <br /><br />
 
   <a href="https://github.com/estuputera">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&height=36&lines=University+Student+%26+Freelance+Full-Stack+Developer;Shipping+Web%2C+Android+%26+Desktop+Apps+from+One+Codebase;Open+for+Freelance+Projects+%26+Collaborations" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=36&lines=AI-Assisted+Full-Stack+Builder+%E2%80%94+Idea+to+Product%2C+Fast;Strong+Laravel+Backend+Roots+%2B+Modern+TypeScript+Stack;University+Student+%7C+Freelance+Web%2C+Mobile+%26+Desktop+Dev" alt="Typing SVG" />
   </a>
 
   <p>
     <img src="https://img.shields.io/badge/Status-Open%20for%20Freelance-10B981?style=for-the-badge&labelColor=0F172A" alt="Open for Freelance" />
-    <img src="https://img.shields.io/badge/Role-University%20Student-38BDF8?style=for-the-badge&labelColor=0F172A" alt="University Student" />
+    <img src="https://img.shields.io/badge/Role-AI--Assisted%20Builder-818CF8?style=for-the-badge&labelColor=0F172A" alt="AI-Assisted Builder" />
+    <img src="https://img.shields.io/badge/University-Student-38BDF8?style=for-the-badge&labelColor=0F172A" alt="University Student" />
     <img src="https://komarev.com/ghpvc/?username=estuputera&label=Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
@@ -18,26 +19,26 @@
 
 ### About Me
 
-I'm **Estu Putera**, a university student and freelance developer focused on turning real-world ideas into clean, fast, and dependable software. I enjoy working across the full stack — from modern responsive web interfaces and backend databases to shipping cross-platform Android and desktop builds.
+I'm **Estu Putera**, a university student and freelance **AI-assisted full-stack builder**. My engineering roots come from building solid backend systems with **Laravel, PHP, and MySQL** — and today I combine those fundamentals with **AI-accelerated ("vibe coding") workflows** and modern **Next.js, TypeScript, and Supabase** to take ideas from concept to real, working products fast.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>What I Build</h4>
+      <h4>How I Build</h4>
       <ul>
-        <li><strong>Full-Stack Web Apps</strong> — Next.js, React, TypeScript &amp; Tailwind CSS</li>
-        <li><strong>Cross-Platform Apps</strong> — Android (Capacitor) &amp; Desktop (Electron)</li>
-        <li><strong>Backend &amp; Data</strong> — Supabase, PostgreSQL, Auth &amp; REST APIs</li>
-        <li><strong>Freelance MVPs</strong> — Landing pages, dashboards &amp; custom tools</li>
+        <li><strong>Idea → Shipped Product Fast</strong> — AI-assisted engineering guided by real full-stack fundamentals</li>
+        <li><strong>Backend Foundations</strong> — Laravel, PHP, MySQL, PostgreSQL &amp; Supabase (Auth, RLS, APIs)</li>
+        <li><strong>Modern Frontend</strong> — Next.js, React, TypeScript &amp; Tailwind CSS</li>
+        <li><strong>Cross-Platform Delivery</strong> — Shipping Web, Android APK (Capacitor) &amp; Desktop (Electron)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Current Focus</h4>
       <ul>
         <li>Building <a href="https://github.com/estuputera/rutinflow"><strong>RutinFlow</strong></a> — cross-platform habit &amp; routine tracker</li>
-        <li>Refining UI/UX craft, performance, and clean TypeScript architecture</li>
-        <li>Balancing university studies with freelance client projects</li>
-        <li>Open to freelance work, remote internships &amp; interesting collaborations</li>
+        <li>Shipping rapid MVPs, dashboards &amp; custom web apps for freelance clients</li>
+        <li>Blending classic MVC / database discipline with modern AI-native dev workflows</li>
+        <li>Open for freelance projects, rapid prototyping &amp; collaborations</li>
       </ul>
     </td>
   </tr>
@@ -48,7 +49,7 @@ I'm **Estu Putera**, a university student and freelance developer focused on tur
 ### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,supabase,postgres,electron,androidstudio,git,github,vercel,vscode&perline=7&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,ts,js,nextjs,react,tailwind,nodejs,supabase,postgres,electron,androidstudio,git,github,vercel&perline=8&theme=dark" alt="Tech Stack" />
 </div>
 
 ---
@@ -62,18 +63,18 @@ I'm **Estu Putera**, a university student and freelance developer focused on tur
       <br />
       <sub>Cross-Platform Habit &amp; Routine Tracker</sub>
       <br /><br />
-      A modern productivity app built from a unified TypeScript codebase that ships to <strong>Web</strong>, <strong>Android APK</strong>, and <strong>Desktop</strong> — featuring Supabase sync, clean analytics, and PDF/Excel export.
+      A modern productivity app built from a unified TypeScript codebase that ships to <strong>Web</strong>, <strong>Android APK</strong>, and <strong>Desktop</strong> — featuring Supabase sync, analytics, and PDF/Excel export.
       <br /><br />
       <code>Next.js 15</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code> <code>Capacitor</code> <code>Electron</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/estuputera?tab=repositories"><strong>Freelance &amp; Web Projects</strong></a>
+      <a href="https://github.com/estuputera?tab=repositories"><strong>Laravel &amp; Custom Web Systems</strong></a>
       <br />
-      <sub>Custom Web Applications &amp; Interactive Tools</sub>
+      <sub>Full-Stack Portals, Dashboards &amp; Freelance MVPs</sub>
       <br /><br />
-      Building tailored web portals, institutional systems, and interactive frontend apps (such as web photobooth &amp; school admission portals) with a focus on usability and speed.
+      Experience building structured backend web applications, school admission portals, and interactive web tools — combining <strong>Laravel/MySQL</strong> reliability with modern frontend workflows.
       <br /><br />
-      <code>React</code> <code>Next.js</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Vercel</code>
+      <code>Laravel</code> <code>PHP</code> <code>MySQL</code> <code>React</code> <code>Next.js</code> <code>Vercel</code>
     </td>
   </tr>
 </table>
@@ -94,7 +95,7 @@ I'm **Estu Putera**, a university student and freelance developer focused on tur
 ### Connect & Hire Me
 
 <div align="center">
-  <p>Have a project in mind or need a developer for your next web/app build? Feel free to reach out.</p>
+  <p>Need a fast MVP, web app, Laravel system, or cross-platform build? Let's talk.</p>
 
   <a href="https://github.com/estuputera">
     <img src="https://img.shields.io/badge/GitHub-estuputera-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
