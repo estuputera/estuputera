@@ -11,7 +11,13 @@
     <img src="https://img.shields.io/badge/Status-Open%20for%20Freelance-10B981?style=for-the-badge&labelColor=0F172A" alt="Open for Freelance" />
     <img src="https://img.shields.io/badge/Role-AI--Assisted%20Builder-818CF8?style=for-the-badge&labelColor=0F172A" alt="AI-Assisted Builder" />
     <a href="https://kanca-trip.vercel.app/">
-      <img src="https://img.shields.io/badge/Latest%20Live-Kanca%20Trip-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A" alt="Latest Live Project: Kanca Trip" />
+      <img src="https://img.shields.io/badge/Live-Kanca%20Trip-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A" alt="Live: Kanca Trip" />
+    </a>
+    <a href="https://rutinflowapp.vercel.app/">
+      <img src="https://img.shields.io/badge/Live-RutinFlow-2563EB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A" alt="Live: RutinFlow" />
+    </a>
+    <a href="https://rutinkas.vercel.app/">
+      <img src="https://img.shields.io/badge/Live-RutinKas-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A" alt="Live: RutinKas" />
     </a>
     <img src="https://komarev.com/ghpvc/?username=estuputera&label=Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
   </p>
@@ -38,7 +44,7 @@ Welcome to **EstuBuilds** — my software engineering &amp; product-building spa
       <h4>Current Focus</h4>
       <ul>
         <li>Shipped <a href="https://kanca-trip.vercel.app/"><strong>Kanca Trip</strong></a> — live mountain trip booking platform &amp; RBAC admin console</li>
-        <li>Expanding <a href="https://github.com/estuputera/rutinflow"><strong>RutinFlow</strong></a> &amp; <a href="https://github.com/estuputera/rutinkas"><strong>RutinKas</strong></a> — personal productivity &amp; freelance finance tools</li>
+        <li>Expanding <a href="https://rutinflowapp.vercel.app/"><strong>RutinFlow</strong></a> &amp; <a href="https://rutinkas.vercel.app/"><strong>RutinKas</strong></a> — live productivity &amp; freelance finance apps</li>
         <li>Building custom web apps, booking systems, internal dashboards &amp; rapid MVPs for clients</li>
         <li>Open for freelance projects, rapid prototyping &amp; technical collaborations</li>
       </ul>
@@ -70,7 +76,7 @@ Welcome to **EstuBuilds** — my software engineering &amp; product-building spa
       <code>React 19</code> <code>Vite 8</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code> <code>Vercel</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/estuputera/rutinflow"><strong>RutinFlow</strong></a>
+      <a href="https://github.com/estuputera/rutinflow"><strong>RutinFlow</strong></a> · <a href="https://rutinflowapp.vercel.app/"><strong>Live Demo ↗</strong></a>
       <br />
       <sub>Cross-Platform Habit, Goals &amp; Time-Blocking Tracker</sub>
       <br /><br />
@@ -81,7 +87,7 @@ Welcome to **EstuBuilds** — my software engineering &amp; product-building spa
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/estuputera/rutinkas"><strong>RutinKas (SakuHarian)</strong></a>
+      <a href="https://github.com/estuputera/rutinkas"><strong>RutinKas (SakuHarian)</strong></a> · <a href="https://rutinkas.vercel.app/"><strong>Live Demo ↗</strong></a>
       <br />
       <sub>Personal &amp; Freelance Project Cashflow Manager</sub>
       <br /><br />
@@ -125,7 +131,13 @@ Welcome to **EstuBuilds** — my software engineering &amp; product-building spa
     <img src="https://img.shields.io/badge/GitHub-EstuBuilds-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://kanca-trip.vercel.app/">
-    <img src="https://img.shields.io/badge/Live%20Showcase-Kanca%20Trip-0369A1?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Showcase" />
+    <img src="https://img.shields.io/badge/Live-Kanca%20Trip-0369A1?style=for-the-badge&logo=vercel&logoColor=white" alt="Kanca Trip Live" />
+  </a>
+  <a href="https://rutinflowapp.vercel.app/">
+    <img src="https://img.shields.io/badge/Live-RutinFlow-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="RutinFlow Live" />
+  </a>
+  <a href="https://rutinkas.vercel.app/">
+    <img src="https://img.shields.io/badge/Live-RutinKas-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="RutinKas Live" />
   </a>
   <!-- Uncomment and fill in your direct contact links:
   <a href="mailto:your-email@example.com">
